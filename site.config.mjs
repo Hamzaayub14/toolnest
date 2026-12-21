@@ -7,7 +7,7 @@ export default {
 
   // Full public address, no trailing slash. Change this when you add a custom domain.
   // Can also be set with the SITE_URL environment variable in Vercel.
-  url: process.env.SITE_URL || 'https://toolnest-online.vercel.app',
+  url: process.env.SITE_URL || 'https://toolnest-online-tools.vercel.app',
 
   contactEmail: 'dev.hamzaayub@gmail.com',
   owner: 'Hamza Ayub',
