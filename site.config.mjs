@@ -17,7 +17,7 @@ export default {
   // Paste your publisher ID once AdSense gives you one, e.g. 'ca-pub-1234567890123456'.
   // While this is empty no ad code is loaded and no empty ad boxes are shown.
   // Can also be set with the ADSENSE_CLIENT environment variable in Vercel.
-  adsenseClient: process.env.ADSENSE_CLIENT || '',
+  adsenseClient: process.env.ADSENSE_CLIENT || 'ca-pub-6326554074797217',
 
   // Optional ad-unit slot IDs (AdSense → Ads → By ad unit → Display ads).
   // Leave empty to use Auto ads only.
