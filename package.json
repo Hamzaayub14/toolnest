@@ -1,0 +1,13 @@
+{
+  "name": "toolnest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free, fast, private online tools (image converter, QR code generator, word counter and more) that run in the browser.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && python3 -m http.server 4321 --directory dist"
+  },
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
